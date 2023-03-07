@@ -94,7 +94,7 @@ Place the Gilded Plate (not a pressure plate btw) on the ground one block away f
 
 ## Place Dragon Pedestal
 
-Place the Dragon Pedestal on top of the Gilded plate (trust me this works). If you place the pedestal without placing the plate, then the next steps will **NOT WORK**. Please refer to [the previous step.](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Steps-to-Actiave-the-End-Portal/_edit#place-gilded-plate)
+Place the Dragon Pedestal on top of the Gilded plate (trust me this works). If you place the pedestal without placing the plate, then the next steps will **NOT WORK**. Please refer to [the previous step.](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Steps-to-Actiave-the-End-Portal#place-gilded-plate)
 
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part12.png" width="50%">
 
