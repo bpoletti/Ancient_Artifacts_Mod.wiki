@@ -11,11 +11,11 @@ This is because you can't just yet (ya silly). Just follow these quick steps
 
 - [Build Base](#build-base)
 - [Place Totems](#place-totems)
-- [Step 3](#step-3)
-- [Step 4](#step-4)
-- [Step 5](#step-5)
-- [Step 6](#step-6)
-- [Step 7](#step-7)
+- [Place Idol](#place-idol)
+- [Use Key](#use-key)
+- [Place Ether Switch](#place-ether-switch)
+- [Place Gilded Plate](#place-gilded-plate)
+- [Place Dragon Pedestal](#place-dragon-pedestal)
 - [Step 8](#step-8)
 
 ## Build Base
@@ -34,18 +34,19 @@ Right in front of the stair leading up to the portal, place a Nender Brick, then
 ## Place Totems
 
 Place the Totem of Order and Totem of Chaos on either side of the dirt. Depending on which direction (North, South, East, or West) the build is facing, you may need to switch the order of the Totems
+
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part2.png" width="50%">
 
 ***
 
-## Step 3
+## Place Idol
 
 Place the Chachapoyan Idol on top of the dirt (did I mention the dirt is crucial to this process)
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part3.png" width="50%">
 
 ***
 
-## Step 4
+## Use Key
 
 Use the Evoker Key on the Idol. The nose should lift up. If it doesn't you have built the statue wrong, most likely the Totems are in the wrong order
    <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part4.png" width="50%">
@@ -70,7 +71,7 @@ Use the Evoker Key on the Idol. The nose should lift up. If it doesn't you have 
 
 ***
 
-## Step 5
+## Place Ether Switch
 
 Place the Ether Lever on the dirt block (did I mention how crucial the dirt block is?) Then switch the lever on
 
@@ -84,16 +85,17 @@ Place the Ether Lever on the dirt block (did I mention how crucial the dirt bloc
 
 ***
 
-## Step 6
+## Place Gilded Plate
 
 Place the Gilded Plate (not a pressure plate btw) on the ground one block away from the statue (one gap from Nender Brick on the ground)
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part11.png" width="50%">
 
 ***
 
-## Step 7
+## Place Dragon Pedestal
 
-Place the Dragon Pedestal on top of the Gilded plate (trust me this works). If you place the pedestal without placing the plate, then the next steps will **NOT WORK**. Please refer to [Step 6.](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Steps-to-Actiave-the-End-Portal/_edit#6-place-the-gilded-plate-not-a-pressure-plate-btw-on-the-ground-one-block-away-from-the-statue-one-gap-from-nender-brick-on-the-ground)
+Place the Dragon Pedestal on top of the Gilded plate (trust me this works). If you place the pedestal without placing the plate, then the next steps will **NOT WORK**. Please refer to [the previous step.](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Steps-to-Actiave-the-End-Portal/_edit#place-gilded-plate)
+
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part12.png" width="50%">
 
 ***
