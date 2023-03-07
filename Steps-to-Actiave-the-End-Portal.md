@@ -9,7 +9,7 @@ This is because you can't just yet (ya silly). Just follow these quick steps
 
 ## **Steps**
 
-1. Right in front of the stair leading up to the portal, place a Nender Brick, then a dirt block on top, then a Nender Brick block on either side of the dirt
+## 1. Right in front of the stair leading up to the portal, place a Nender Brick, then a dirt block on top, then a Nender Brick block on either side of the dirt
 
 <table>
   <tr>
@@ -20,17 +20,17 @@ This is because you can't just yet (ya silly). Just follow these quick steps
 
 ***
 
-2. Place the Totem of Order and Totem of Chaos on either side of the dirt. Depending on which direction (North, South, East, or West) the build is facing, you may need to switch the order of the Totems
+## 2. Place the Totem of Order and Totem of Chaos on either side of the dirt. Depending on which direction (North, South, East, or West) the build is facing, you may need to switch the order of the Totems
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part2.png" width="50%">
 
 ***
 
-3. Place the Chachapoyan Idol on top of the dirt (did I mention the dirt is crucial to this process)
+## 3. Place the Chachapoyan Idol on top of the dirt (did I mention the dirt is crucial to this process)
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part3.png" width="50%">
 
 ***
 
-4. Use the Evoker Key on the Idol. The nose should lift up. If it doesn't you have built the statue wrong, most likely the Totems are in the wrong order
+## 4. Use the Evoker Key on the Idol. The nose should lift up. If it doesn't you have built the statue wrong, most likely the Totems are in the wrong order
    <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part4.png" width="50%">
 
    * Then use the Ankh Pendant on the Idol. The Pendant will be consumed and the Idol should look something like this 
@@ -53,7 +53,7 @@ This is because you can't just yet (ya silly). Just follow these quick steps
 
 ***
 
-5. Place the Ether Lever on the dirt block (did I mention how crucial the dirt block is?) Then switch the lever on
+## 5. Place the Ether Lever on the dirt block (did I mention how crucial the dirt block is?) Then switch the lever on
 
    <table>
    <tr>
@@ -65,13 +65,12 @@ This is because you can't just yet (ya silly). Just follow these quick steps
 
 ***
 
-6. Place the Gilded Plate (not a pressure plate btw) on the ground one block away from the statue (one gap from Nender Brick on the ground)
-<a id="step-6"></a>
+## 6. Place the Gilded Plate (not a pressure plate btw) on the ground one block away from the statue (one gap from Nender Brick on the ground)
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part11.png" width="50%">
 
 ***
 
-7. Place the Dragon Pedestal on top of the Gilded plate (trust me this works). If you place the pedestal without placing the plate, then the next steps will **NOT WORK**. Please refer to [Step 6.](#step-6)
+## 7. Place the Dragon Pedestal on top of the Gilded plate (trust me this works). If you place the pedestal without placing the plate, then the next steps will **NOT WORK**. Please refer to [Step 6.](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Steps-to-Actiave-the-End-Portal/_edit#6-place-the-gilded-plate-not-a-pressure-plate-btw-on-the-ground-one-block-away-from-the-statue-one-gap-from-nender-brick-on-the-ground)
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part12.png" width="50%">
 
 
