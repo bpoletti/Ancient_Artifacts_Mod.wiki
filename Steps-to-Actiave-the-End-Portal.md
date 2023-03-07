@@ -19,4 +19,4 @@ This is because you can't just yet (ya silly). Just follow these quick steps
 </table>
 
 2. Place the Totem of Order and Totem of Chaos on either side of the dirt. Depending on which direction (North, South, East, or West) the build is facing, you may need to switch the order of the Totems
-<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part2.png " width="50%">
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part2.png" width="50%">
