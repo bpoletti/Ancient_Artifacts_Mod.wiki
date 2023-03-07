@@ -1,4 +1,22 @@
 ## Can't Place Eye of Ender in Frame?
-<div style="text-align:center;">
-  <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/noeye.png" style="border: 2px solid purple;" width="50%">
-</div>
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/noeye.png" width="50%">
+
+***
+
+This is because you can't just yet (ya silly). Just follow these quick steps
+
+***
+
+## Steps
+
+1. Right in front of the stair leading up to the portal, place a Nender Brick, then a dirt block on top, then a Nender Brick block on either side of the dirt
+
+<table>
+  <tr>
+    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part1.png" width="100%"></td>
+    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/step1.png" width="100%"></td>
+  </tr>
+</table>
+
+2. Place the Totem of Order and Totem of Chaos on either side of the dirt. Depending on which direction (North, South, East, or West) the build is facing, you may need to switch the order of the Totems
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part2.png " width="50%">
