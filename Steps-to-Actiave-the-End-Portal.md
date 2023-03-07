@@ -26,9 +26,11 @@ This is because you can't just yet (ya silly). Just follow these quick steps
 ***
 
 3. Place the Chachapoyan Idol on top of the dirt (did I mention the dirt is crucial to this process)
-<table>
-  <tr>
-    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part3.png" width="100%"></td>
-    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/step3.png" width="100%"></td>
-  </tr>
-</table>
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part3.png" width="50%">
+
+***
+
+4. Use the Evoker Key on the Idol. The nose should lift up. If it doesn't you have built the statue wrong, most likely the Totems are in the wrong order
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part4.png" width="50%">
+
+
