@@ -93,6 +93,7 @@ Place the Ether Lever on the dirt block (did I mention how crucial the dirt bloc
 ## Place Gilded Plate
 
 Place the Gilded Plate (not a pressure plate btw) on the ground one block away from the statue (one gap from Nender Brick on the ground)
+
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part11.png" width="50%">
 
 ***
