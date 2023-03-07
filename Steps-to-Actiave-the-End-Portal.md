@@ -32,5 +32,22 @@ This is because you can't just yet (ya silly). Just follow these quick steps
 
 4. Use the Evoker Key on the Idol. The nose should lift up. If it doesn't you have built the statue wrong, most likely the Totems are in the wrong order
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part4.png" width="50%">
+ 
+* Then use the Ankh Pendant on the Idol. The Pendant will be consumed and the Idol should look something like this 
+
+  * <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part5.png" width="40%">
+
+* Then use the Elder Guardian Scales on the Idol. The Scales will be consumed and the Idol should something like this
+
+  * <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part6.png" width="40%">
+
+* Then while holding the Elixer of Drake and looking at the Idol, use the potion on the Idol. The Idol's eyes should turn **blue** and an Orb of Infinium should pop out from the top. It should look something like this
+
+  * <table>
+  <tr>
+    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part7.png" width="100%"></td>
+    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/step4.jpg" width="100%"></td>
+  </tr>
+</table>
 
 
