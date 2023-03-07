@@ -63,6 +63,12 @@ This is because you can't just yet (ya silly). Just follow these quick steps
    </table>
 
 
+***
+
 6. Place the Gilded Plate (not a pressure plate btw) on the ground one block away from the statue (one gap from Nender Brick on the ground)
 
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part11.png" width="50%">
+
+***
+
+7. Place the Dragon Pedestal on top of the Gilded plate (trust me this works). If you place the pedestal without placing the plate, then the next steps will **NOT WORK**. Please refer to 
