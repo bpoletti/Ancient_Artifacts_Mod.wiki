@@ -16,7 +16,11 @@ This is because you can't just yet (ya silly). Just follow these quick steps
 - [Place Ether Switch](#place-ether-switch)
 - [Place Gilded Plate](#place-gilded-plate)
 - [Place Dragon Pedestal](#place-dragon-pedestal)
-- [Step 8](#step-8)
+- [Place Fossil](#place-fossil)
+- [Use Heart of the Sea](#use-heart-of-the-sea)
+- [Use Orb of Infinium](#use-orb-of-infinium)
+- [Use End Staff](#use-end-staff)
+- [Verify Eye of Ender](#verify-eye-of-ender)
 
 ## Build Base
 
@@ -49,6 +53,7 @@ Place the Chachapoyan Idol on top of the dirt (did I mention the dirt is crucial
 ## Use Key
 
 Use the Evoker Key on the Idol. The nose should lift up. If it doesn't you have built the statue wrong, most likely the Totems are in the wrong order
+
    <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part4.png" width="50%">
 
    * Then use the Ankh Pendant on the Idol. The Pendant will be consumed and the Idol should look something like this 
@@ -73,7 +78,7 @@ Use the Evoker Key on the Idol. The nose should lift up. If it doesn't you have 
 
 ## Place Ether Switch
 
-Place the Ether Lever on the dirt block (did I mention how crucial the dirt block is?) Then switch the lever on
+Place the Ether Lever on the dirt block (did I mention how crucial the dirt block is?) Then switch the lever on.
 
    <table>
    <tr>
@@ -100,11 +105,60 @@ Place the Dragon Pedestal on top of the Gilded plate (trust me this works). If y
 
 ***
 
-## Step 8
+## Place Fossil
 
-While looking at the bottom half of the pedestal, place the Dragon Fossil on the pedestal. (quick note, if at any point you need to destroy and move the pedestal after this step, break it from the top half)
+While looking at the bottom half of the pedestal, place the Dragon Fossil on the pedestal. (quick note, if at any point you need to destroy and move the pedestal after this step, break it from the top half). The fossil will be removed from your inventory.
 
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part13.png" width="50%">
 
 ***
 
+## Use Heart of the Sea
+
+While looking now at the upper half of the pedestal (at the fossil) place a Heart of the Sea in the dragon's mouth (trust me again it works) The heart wil be consumed.
+
+<table>
+  <tr>
+    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part15.png" width="100%"></td>
+    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/step5c.png" width="100%"></td>
+  </tr>
+</table>
+
+***
+
+## Use Orb of Infinium
+
+While again looking at the fossil, use the Orb of Infinium. The Orb should be removed from your inventory and the eyes should light up pinkish.
+
+<table>
+  <tr>
+    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part16.png" width="100%"></td>
+    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/step5d.jpg" width="100%"></td>
+  </tr>
+</table>
+
+***
+
+## Use End Staff
+
+The end staff is a funny object (I coded it myself (plus a bit of help from ChatGPT)) while looking directly at the pedestal, use the staff. There is no direct idicator that tells you it hit (working on fleshing out the functionality) but after this step, the eye of ender should be placable again
+
+<table>
+  <tr>
+    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part17.png" width="100%"></td>
+    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part18.png" width="100%"></td>
+  </tr>
+</table>
+
+***
+
+## Verify Eye of Ender
+
+Verify now that you can use the Eyes of Ender on the End portal frame (the mod checks to see that the structure is made within a ~12 block radius of where you are plaing the Eye. The Portal should now be active and the Ancient Artifacts are now complete! or build idek.
+
+<table>
+  <tr>
+    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/tryeyes.png" width="100%"></td>
+    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/stepscomplete.png" width="100%"></td>
+  </tr>
+</table>
