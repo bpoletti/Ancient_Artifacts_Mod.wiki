@@ -51,3 +51,13 @@ This is because you can't just yet (ya silly). Just follow these quick steps
 </table>
 
 
+***
+
+5. Place the Ether Lever on the dirt block (did I mention how crucial the dirt block is?) Then switch the lever on
+
+<table>
+  <tr>
+    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part9.png" width="100%"></td>
+    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part10.png" width="100%"></td>
+  </tr>
+</table>
