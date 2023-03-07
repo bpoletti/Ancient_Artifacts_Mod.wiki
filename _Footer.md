@@ -1,0 +1,1 @@
+[Jump back to the Top](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Steps-to-Actiave-the-End-Portal#steps)
