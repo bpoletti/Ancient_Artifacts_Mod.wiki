@@ -45,7 +45,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ***
 
-## Chachapoyan Idol <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ancientartifactsicon.png" width="5%" align="middle">
+## **Chachapoyan Idol** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ancientartifactsicon.png" width="5%" align="middle">
 
 <table style="width:100%;table-layout:fixed;">
   <tr>
@@ -75,7 +75,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ***
 
-## Ankh Pendant <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ankh_pendant.png" width="5%" align="middle">
+## **Ankh Pendant** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ankh_pendant.png" width="5%" align="middle">
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/egyptian-ankh-pendant.jpg" width="40%">
 
 ### Where to find?
@@ -91,7 +91,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ***
 
-## Dragon Pedestal <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dragon_pedestal.png" width="5%" align="middle">
+## **Dragon Pedestal** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dragon_pedestal.png" width="5%" align="middle">
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/pedestal2.png" width="50%">
 
 ### Where to find?
@@ -107,7 +107,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ***
 
-## Nether Grass <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/nether_grass.png" width="5%" align="middle">
+## **Nether Grass** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/nether_grass.png" width="5%" align="middle">
 
 ### Where to find?
 
@@ -122,7 +122,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ***
 
-## Mycelium Dust <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/mycelium_dust.png" width="5%" align="middle">
+## **Mycelium Dust** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/mycelium_dust.png" width="5%" align="middle">
 
 ### Where to find?
 
