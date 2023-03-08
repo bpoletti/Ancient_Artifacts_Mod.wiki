@@ -102,34 +102,49 @@ This page will have all of the different crafting and brewing recipes, different
 
 1. First brew an Awkward Potion (look it up if you need to) and place one in the brewing stand.
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/potionawkward.png" width="50%">
-2. Place [the nether grass](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#nether-grass-) in the brewing stand. This will make Elixer Base I.
+
+***
+
+2. Place the Nether Grass in the brewing stand. This will make Elixer Base I.
 <table>
    <tr>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/grassn.png" width="100%"></td>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/base1.png" width="100%"></td>
    </tr>
 </table>
-3. Leaving each Base int the brewing stand going forward, place [the mycelium dust](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#mycelium-dust-) in the brewing stand. This will make Elixer Base II.
+
+***
+
+3. Leaving each Base int the brewing stand going forward, place the Mycelium Dust in the brewing stand. This will make Elixer Base II.
 <table>
    <tr>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dustn.png" width="100%"></td>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/base2.png" width="100%"></td>
    </tr>
 </table>
-4. Place [the black ice](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#black-ice-) in the brewing stand. This will make Elixer Base III.
+
+***
+
+4. Place the Black Ice in the brewing stand. This will make Elixer Base III.
 <table>
    <tr>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/blackicen.png" width="100%"></td>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/base3.png" width="100%"></td>
    </tr>
 </table>
-5. Place [the red ice](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#red-ice-) in the brewing stand. This will make Elixer Base IV.
+
+***
+
+5. Place the Red Ice in the brewing stand. This will make Elixer Base IV.
 <table>
    <tr>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/redicen.png" width="100%"></td>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/base4.png" width="100%"></td>
    </tr>
 </table>
+
+***
+
 6. Place the Firefly Orb in the brewing stand. This will make Elixer Base V.
 <table>
    <tr>
@@ -137,7 +152,10 @@ This page will have all of the different crafting and brewing recipes, different
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/base5.png" width="100%"></td>
    </tr>
 </table>
-7. Now place [the warden's heart](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#wardens-heart-) in the brewing stand. This will then create the Elixer of Drake, which you can now use for the rest of the steps.
+
+***
+
+7. Now place the Warden's Heart in the brewing stand. This will then create the Elixer of Drake, which you can now use for the rest of the steps.
 <table>
    <tr>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/drakepotion.png" width="100%"></td>
