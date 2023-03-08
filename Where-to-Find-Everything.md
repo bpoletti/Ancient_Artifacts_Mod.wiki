@@ -93,3 +93,14 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ## Dragon Pedestal <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dragon_pedestal.png" width="5%" align="middle">
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/pedestal2.png" width="50%">
+
+### Where to find?
+
+* The Dragon Pedestal can found in any dungeon chest. It has a 40% chance of spawning. A placable block, however when placed on top of a a Gilded Plate, will combine with the plate and change the base bottom texture of the block. This is necessary for the steps for activating the End portal. Also refer to the steps page to know more about what can be placed on the pedestal and in what order.
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dungeonchest.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dungeonchesti.png" width="100%"></td>
+   </tr>
+</table>
