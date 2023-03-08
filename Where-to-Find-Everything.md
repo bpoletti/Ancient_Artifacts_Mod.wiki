@@ -57,7 +57,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ### Where to find?
 
-* The Chachapoyan Idol can be found in both the main and hidden chest in a jungle temple. Its based on the golden idol from the first Indiana Jones movie, modeled after a villager's head. Since jungle temples can be super rare to find in many worlds, especially older seeds, the drop chance is 90%. To see all forms of the Idol, please refer to the Recepies and More! page. 
+* The Chachapoyan Idol can be found in both the main and hidden chest in a jungle temple. Its based on the golden idol from the first Indiana Jones movie, modeled after a villager's head. Since jungle temples can be super rare to find in many worlds, especially older seeds, the drop chance is 90%. To see all forms of the Idol, please refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page. 
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/temple.png" width="50%">
 <table>
    <tr>
@@ -102,5 +102,35 @@ Here is a list of all of the items that need to be found in the game and where t
    <tr>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dungeonchest.png" width="100%"></td>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dungeonchesti.png" width="100%"></td>
+   </tr>
+</table>
+
+***
+
+## Nether Grass <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/nether_grass.png" width="5%" align="middle">
+
+### Where to find?
+
+* Nether Grass can be found in any ruined porta chest. It has a 90% chance of droping and can spawn anywhere from 1-3 in a chest. This item is used to make Elixer Base I. Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ruinedportalchest.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ruinedportalchesti.png" width="100%"></td>
+   </tr>
+</table>
+
+***
+
+## Mycelium Dust <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/mycelium_dust.png" width="5%" align="middle">
+
+### Where to find?
+
+* As in the name, Mycelium Dust comes from the Mycelium grass block. But how you may be asking? By right clicking with any shovel on Mycelium Block, there is a chance Mycelium Dust pops out. Be careful though because the Mycelium dust will then turn into a dirt block (it'll grow back later, right?). There is a 10% percent chance of dust poping out of the block, and a 90% chance of a dirt block dropping out of the block after it is turned into a Dirt block. Its dirt on dirt.
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/mycelium1.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/mycelium2.png" width="100%"></td>
    </tr>
 </table>
