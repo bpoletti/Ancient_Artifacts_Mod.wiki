@@ -84,6 +84,32 @@ This page will have all of the different crafting and brewing recipes, different
 
 ***
 
+## Obtain Firefly Buds
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/greenlight1.png" width="50%">
+
+* Once obtaining the Froglights from following the [where to find firefly buds page](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#firefly-buds---), you will need to smelt the in the furnace. This is pretty self explanatory, Once smelting thr froglights, you get the fireflies. You need all 3 colors for the Orb however.
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/smeltorange.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/orangefirefly.png" width="100%"></td>
+   </tr>
+</table>
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/smeltgreen.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/greenfirefly.png" width="100%"></td>
+   </tr>
+</table>
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/smeltpurple.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/purplefirefly.png" width="100%"></td>
+   </tr>
+</table>
+
+***
+
+
 ## Craft Firefly Orb <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/firefly_orb.png" width="5%" allign=middle>
 
 * The Firefly Orb contains all of the firefly buds and is used for brewing the Elixir of Drake. It gets crushed up in the brewing stand and acts as one of the key ingredients for the Bases.
