@@ -195,7 +195,7 @@ Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_M
 
 ### Where to find?
 
-* Modeled after the blaze rod, this mysterious item may have been one used by Endermen to make tools. Wait Endermen and tools? The Ender Rod can be found in the corridor chests in any Stronghold. It has a 95% percent chance of finding so you will easily be able to obtain it once you reach the End Portal.
+* Modeled after the blaze rod, this mysterious item may have been one used by Endermen to make tools. Wait Endermen and tools? The Ender Rod can be found in the corridor chests in any Stronghold. It has a 95% percent chance of finding so you will easily be able to obtain it once you reach the End Portal. it is used to craft the [Ender Staff](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!#crafting-the-end-staff-) which you can learn more about on the Recipes and more page.
 
 <table>
    <tr>
