@@ -18,7 +18,6 @@
     - [Where to find?](#where-to-find-ankh-pendant)
 ## [Steps to Activate the End Portal](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Steps-to-Actiave-the-End-Portal)
   - [Can't Place Eye of Ender in Frame?](#cant-place-eye-of-ender-in-frame)
-  - [Steps](#steps)
     - [Build Base](#build-base)
     - [Place Totems](#place-totems)
     - [Place Idol](#place-idol)
