@@ -11,7 +11,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/totemorder2.png" width="50%">
 
-### Where can it be found?: 
+### Where can it be found? 
 
 * The Totem of of Order can be found in any village naturally generated in the world (plains, desert, snowy, taiga, and savanna)
 
