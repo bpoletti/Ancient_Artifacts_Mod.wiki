@@ -76,7 +76,7 @@ Here is a list of all of the items that need to be found in the game and where t
 ***
 
 ## **Ankh Pendant** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ankh_pendant.png" width="5%" align="middle">
-<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/egyptian-ankh-pendant.jpg" width="40%">
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/egyptian-ankh-pendant.jpg" width="50%">
 
 ### Where to find?
 
