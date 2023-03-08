@@ -7,10 +7,6 @@ This is because you can't just yet (ya silly). Just follow these quick steps
 
 ***
 
-# **Steps**
-
-
-
 ## Build Base
 
 Right in front of the stair leading up to the portal, place a Nender Brick, then a dirt block on top, then a Nender Brick block on either side of the dirt
