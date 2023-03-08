@@ -11,7 +11,7 @@ There is also a new update for Minecraft coming out if you have been living unde
 This monument configured using all of the custom items/blocks added to the game, placed and used in the right way will allow for the eyes of ender to be placed in the End Portal frame. There are plans in the future to flesh these items out more, give them more functionality, and more ways to find in the world, but for now version 1 achieves the mods goal.
 
 
-## What it adds (High Level)
+## What it Adds (High Level)
 
 - Several new blocks and items including a magic staff
 - Changes to loottables in the world
