@@ -48,7 +48,7 @@ Use the Evoker Key on the Idol. The nose should lift up. If it doesn't you have 
 
       * <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part6.png" width="40%">
 
-   * Then while holding the Elixer of Drake and looking at the Idol, use the potion on the Idol. The Idol's eyes should turn **blue** and an Orb of Infinium should pop out from the top. It should look something like this
+   * Then while holding the [Elixir of Drake](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!#brew-the-elixir-of-drake) and looking at the Idol, use the potion on the Idol. The Idol's eyes should turn **blue** and an Orb of Infinium should pop out from the top. It should look something like this
 
       * <table>
       <tr>
