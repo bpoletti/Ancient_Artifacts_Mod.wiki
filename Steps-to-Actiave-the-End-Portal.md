@@ -134,7 +134,7 @@ While again looking at the fossil, use the Orb of Infinium. The Orb should be re
 <table>
   <tr>
     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part16.png" width="100%"></td>
-    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/step5d.jpg" width="100%"></td>
+    <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/step5d.png" width="100%"></td>
   </tr>
 </table>
 
