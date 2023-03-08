@@ -28,6 +28,6 @@ If you have any questions, suggestions, or issues, put the on the issues page or
 
 ## Credits
 
-EA6LE WIN6S (Brandon P)
+[EA6LE WIN6S](https://www.youtube.com/@ea6lewin6s) (Brandon P)
 
 
