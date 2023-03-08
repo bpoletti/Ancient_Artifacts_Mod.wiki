@@ -57,7 +57,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ### Where to find?
 
-* The Chachapoyan Idol can be found in both the main and hidden chest in a jungle temple. Its based on the golden idol from the first Indiana Jones movie, modeled after a villager's head. Since jungle temples can be super rare to find in many worlds, especially older seeds, the drop chance is 90%.
+* The Chachapoyan Idol can be found in both the main and hidden chest in a jungle temple. Its based on the golden idol from the first Indiana Jones movie, modeled after a villager's head. Since jungle temples can be super rare to find in many worlds, especially older seeds, the drop chance is 90%. To see all forms of the Idol, please refer to the Recepies and More! page. 
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/temple.png" width="50%">
 <table>
    <tr>
@@ -89,3 +89,6 @@ Here is a list of all of the items that need to be found in the game and where t
    </tr>
 </table>
 
+***
+
+##
