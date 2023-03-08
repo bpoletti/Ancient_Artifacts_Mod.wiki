@@ -26,7 +26,7 @@ Right in front of the stair leading up to the portal, place a Nender Brick, then
 
 ## Place Totems
 
-Place the Totem of Order and Totem of Chaos on either side of the dirt. Depending on which direction (North, South, East, or West) the build is facing, you may need to switch the order of the Totems
+Place the [Totem of Order](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#totem-of-order-) and [Totem of Chaos](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#totem-of-chaos-) on either side of the dirt. Depending on which direction (North, South, East, or West) the build is facing, you may need to switch the order of the Totems
 
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part2.png" width="50%">
 
