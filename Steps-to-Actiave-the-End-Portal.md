@@ -12,7 +12,7 @@ This is because you can't just yet (ya silly). Just follow these quick steps
 - [Build Base](#build-base)
 - [Place Totems](#place-totems)
 - [Place Idol](#place-idol)
-- [Use Key](#use-key)
+- [The Elderian Monument](#the-elderian-monument)
 - [Place Ether Switch](#place-ether-switch)
 - [Place Gilded Plate](#place-gilded-plate)
 - [Place Dragon Pedestal](#place-dragon-pedestal)
@@ -50,7 +50,7 @@ Place the Chachapoyan Idol on top of the dirt (did I mention the dirt is crucial
 
 ***
 
-## Use Key
+## The Elderian Monument
 
 Use the Evoker Key on the Idol. The nose should lift up. If it doesn't you have built the statue wrong, most likely the Totems are in the wrong order
 
