@@ -41,7 +41,6 @@
     - [Use End Staff](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Steps-to-Actiave-the-End-Portal#use-end-staff)
     - [Verify Eye of Ender](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Steps-to-Actiave-the-End-Portal#verify-eye-of-ender)
 ## [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!)
- - [Crafting Recipes, Structures, blockstates, and other useful information](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Steps-to-Actiave-the-End-Portal)
     - [Better Igloos](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!#better-igloos)
     - [Can't Place the Eye of Ender](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!#cant-place-the-eye-of-ender)
     - [Shovels used on Red Sand and Mycelium](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!#shovels-used-on-red-sand-and-mycelium)
