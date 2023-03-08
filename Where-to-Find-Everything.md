@@ -13,5 +13,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 * The Totem of of Order can be found in any village naturally generated in the world (plains, desert, snowy, taiga, and savanna)
 
-* T
+* Typical spawn chest with respective percent chance of finding the totem in are: 
+
+Amorer Village chest | 30%
 
