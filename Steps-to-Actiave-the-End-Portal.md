@@ -3,7 +3,7 @@
 
 ***
 
-This is because you can't just yet (ya silly). Just follow these quick steps
+This is because you can't just yet (ya silly). Just follow these quick steps:
 
 ***
 
