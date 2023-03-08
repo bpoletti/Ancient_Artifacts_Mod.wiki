@@ -127,6 +127,7 @@ Here is a list of all of the items that need to be found in the game and where t
 ### Where to find?
 
 * As in the name, Mycelium Dust comes from the Mycelium grass block. But how you may be asking? By right clicking with any shovel on Mycelium Block, there is a chance Mycelium Dust pops out. Be careful though because the Mycelium dust will then turn into a dirt block (it'll grow back later, right?). There is a 10% percent chance of dust poping out of the block, and a 90% chance of a dirt block dropping out of the block after it is turned into a Dirt block. Its dirt on dirt.
+The Mycelium Dust is used to make Elixer Base II. Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page.
 
 <table>
    <tr>
@@ -134,3 +135,75 @@ Here is a list of all of the items that need to be found in the game and where t
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/mycelium2.png" width="100%"></td>
    </tr>
 </table>
+
+## **Black Ice** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/black_ice.png" width="5%" align="middle">
+
+### Where to find?
+
+* Modeled after the Amythist Crystals in Minecraft, it can be found in the research basement chest under the igloos that naturally generate in the world (don't believe this includes ones found in villages). The igloos now have a 90% chance of generating the basement beneath it vs 50% normally, and the black ice has a 90% chance of dropping in that chest due to the rarity of finding igloos.
+Black Ice is used to make Elixer Base III. Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page.
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/igloo2.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/iglooh.png" width="100%"></td>
+   </tr>
+</table>
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/igloochest.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/igloochesti.png" width="100%"></td>
+   </tr>
+</table>
+
+***
+
+## **Red Ice** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/red_ice.png" width="5%" align="middle">
+
+### Where to find?
+
+* Red ice is similar to Mycelium dust in how its found. Since red sand only generates in the Badlands biome (to my knowledge) you will have to travle to a Badlands biome with redsand generated. By right clicking with a shovle, the red sand will turn into normal sand. In this case, there is a 5% chance of red ice popping out of the red sand and a 95% chance of a dead bush popping out (aww bummer). (In 1.20, I may try to make red suspicious sand that natuarlly generates in the badlands and requires a brush to dig, but currently this is how it works).
+Red Ice is used to make Elixer Base IV. Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page.
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/redsand1.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/redsand2.png" width="100%"></td>
+   </tr>
+</table>
+
+***
+
+## **Dragon Fossil** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dragon_fossil.png" width="5%" align="middle">
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/fossil1.png" width="50%">
+
+### Where to find?
+
+* Modeled after the Ender Dragon head, this item can be found in any chest in an Abandon Mineshaft. It has a 75% chance of dropping in the chest.
+Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page to see all states of the fossil head, where it goes in the structure configuration, and what items are needed.
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/mineshaftchest.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/mineshaftchesti.png" width="100%"></td>
+   </tr>
+</table>
+
+***
+
+## **Ender Rod** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ender_rod.png" width="5%" align="middle">
+
+### Where to find?
+
+* Modeled after the blaze rod, this mysterious item may have been one used by Endermen to make tools. Wait Endermen and tools? The Ender Rod can be found in the corridor chests in any Stronghold. It has a 95% percent chance of finding so you will easily be able to obtain it once you reach the End Portal.
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/strongholdchest.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/strongholdchesti.png" width="100%"></td>
+   </tr>
+</table>
+
+***
+
+## **Firefly Buds** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ochre_firefly_bud.png" width="10%" align="middle"> <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/pearlescent_firefly_bud.png" width="10%" align="middle"> <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/verdant_firefly_bud.png" width="10%" align="middle">
