@@ -91,4 +91,5 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ***
 
-##
+## Dragon Pedestal <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dragon_pedestal.png" width="5%" align="middle">
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/pedestal2.png" width="50%">
