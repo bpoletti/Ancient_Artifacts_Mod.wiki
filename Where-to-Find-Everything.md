@@ -302,3 +302,11 @@ The nender bricks are used as part of the pedestal structure, so make sure to vi
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/fortresschesti.png" width="100%"></td>
    </tr>
 </table>
+
+***
+
+## **Dirt Block (Very Important)** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dirt.png" width="5%" align="middle">
+
+### Where to find?
+
+* Seriously, did you just scroll all the way down just to know where to find DIRT??? You should uninstall. Like seriously. But in all seriousness, you **MUST OBTAIN A DIRT BLOCK**! Its one of the most ancient of artifacts, stemming back all the way to the Earth's inception, literally. Legends say the first of The Builders used this block to construct their homes and protect themselves from mobs such as Zombies, Spiders, and Creepers back in the OG days. If you litterly look down most of the time when you spawn or in any biome with grass in it, just dig down one block. Yes I know I just said dig down, sue me. Make sure not to use a Silk touch tool to obtain the grass and you are guarenteed 100% of the time to get a dirt block to drop, unless you're unlucky. The dirt block is used for the artifact structure, so make sure to visit the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page for more info. (Trust me without the dirt block, the idol and the pedestal don't work).
