@@ -6,8 +6,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ***
 
-## Totem of Order
-<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/totem_of_order.png" width="10%">
+## **Totem of Order** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/totem_of_order.png" width="5%" align="middle">
 
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/totemorder2.png" width="50%">
 
@@ -29,8 +28,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ***
 
-## Totem of Chaos
-<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/totem_of_chaos.png" width="10%">
+## **Totem of Chaos** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/totem_of_chaos.png" width="5%" align="middle">
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/totemchaos2.png" width="50%">
 
 ### Where to find? 
@@ -43,3 +41,8 @@ Here is a list of all of the items that need to be found in the game and where t
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/outpostchesti.png" width="100%"></td>
    </tr>
 </table>
+
+
+***
+
+## Chachapoyan Idol
