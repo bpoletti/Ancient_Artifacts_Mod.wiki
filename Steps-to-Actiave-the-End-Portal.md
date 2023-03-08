@@ -1,7 +1,6 @@
 # Can't Place Eye of Ender in Frame?
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/noeye.png" width="50%">
 
-***
 
 This is because you can't just yet (ya silly). Just follow these quick steps:
 
