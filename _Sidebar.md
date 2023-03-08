@@ -1,3 +1,5 @@
+# Table of Contents
+
 - [Home](#home)
 - [Ancient Artifacts](#ancient-artifacts)
   - [Description](#description)
