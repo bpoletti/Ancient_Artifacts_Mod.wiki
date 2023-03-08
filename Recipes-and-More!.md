@@ -187,3 +187,9 @@ This page will have all of the different crafting and brewing recipes, different
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/drakepotion.png" width="100%"></td>
    </tr>
 </table>
+
+***
+
+## The Idol and Dragon Head Forms
+
+The Idol and the Dragon Fossil both have 4 different states. 
