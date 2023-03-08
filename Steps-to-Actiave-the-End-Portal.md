@@ -9,18 +9,7 @@ This is because you can't just yet (ya silly). Just follow these quick steps
 
 # **Steps**
 
-- [Build Base](#build-base)
-- [Place Totems](#place-totems)
-- [Place Idol](#place-idol)
-- [The Elderian Monument](#the-elderian-monument)
-- [Place Ether Switch](#place-ether-switch)
-- [Place Gilded Plate](#place-gilded-plate)
-- [Place Dragon Pedestal](#place-dragon-pedestal)
-- [Place Fossil](#place-fossil)
-- [Use Heart of the Sea](#use-heart-of-the-sea)
-- [Use Orb of Infinium](#use-orb-of-infinium)
-- [Use End Staff](#use-end-staff)
-- [Verify Eye of Ender](#verify-eye-of-ender)
+
 
 ## Build Base
 
