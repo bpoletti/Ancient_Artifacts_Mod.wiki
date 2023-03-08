@@ -261,7 +261,7 @@ This item is used to make the Elixer of Drake, make sure to visit the [Recipes a
 ### Where to find?
 
 * The Evoker key is one of the items like the Warden's Heart that helps this mod make Elytra and the End late game. It can be found all the way at the Woodland Mansion and has a 60% chance of spawnin in any of the main loot chests. If for some reason the mansion didn't spawn with any keys, I made it where when killing an Evoker, it also will drop the key. This may be changes in later versions to help force players to explore to the mansion vs waiting till they get wings.
-This item is used on the Idol, so make sure to visit the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page.
+This item is used on the Idol, so make sure to visit the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page for more info.
 
 <table>
    <tr>
@@ -277,7 +277,7 @@ This item is used on the Idol, so make sure to visit the [Recipes and More!](htt
 
 ### Where to find?
 
-* Completely based of the texure of the Gilded Blackstone block, this a 1 pixle tall plate (not a pressure plate) that can be found in any of the chest of a Piglin Bastion. The plate is used as part of the pedestal structure, so make sure to visit the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page.
+* Completely based of the texure of the Gilded Blackstone block, this a 1 pixle tall plate (not a pressure plate) that can be found in any of the chest of a Piglin Bastion. The plate is used as part of the pedestal structure, so make sure to visit the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page for more info.
 
 | Chest Type           | Chance of Finding Plate |
 |---------------------|-------------------------|
@@ -285,3 +285,20 @@ This item is used on the Idol, so make sure to visit the [Recipes and More!](htt
 | Treasure chest       | 85%                     |
 | Other chests         | 50%                     |
 
+
+***
+
+## **Nender Bricks** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/nender_brick.png" width="5%" align="middle">
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/nender1.png" width="50%">
+
+### Where to find?
+
+* Ohh cool, Blue Nether Bricks!! This is mostly modeled off of the Red Nether Bricks but uses the Warped forest color pallete. It can be found most of the Nether Fortess chest with an 85% chance of being dropped ina chest and anywhere from 3 to 7 will drop in a chest. I may add more ways to find/make Nender bricks in future updates so it can be used more as a building material as well. 
+The nender bricks are used as part of the pedestal structure, so make sure to visit the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page for more info.
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/fortresschest.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/fortresschesti.png" width="100%"></td>
+   </tr>
+</table>
