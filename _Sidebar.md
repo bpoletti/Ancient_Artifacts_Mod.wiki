@@ -3,7 +3,7 @@
 ## [Home](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Home)
 - [Ancient Artifacts](#ancient-artifacts)
   - [Description](#description)
-  - [What it adds (High Level)](#what-it-adds-high-level)
+  - [What it Adds (High Level)](#what-it-adds-high-level)
   - [Compatibility](#compatibility)
   - [Support](#support)
   - [Credits](#credits)
