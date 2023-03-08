@@ -56,12 +56,81 @@ This page will have all of the different crafting and brewing recipes, different
 ### How to craft?
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/craftstaff.png" width="50%">
 
-*To craft the staff, you will need 1 Eye of Ender (can be crafted with blaze powder and Ender Pearl), one Nether Star (yes this means you'll need to kill the Wither), and one [Ender Rod](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#ender-rod-)
+* To craft the staff, you will need 1 Eye of Ender (can be crafted with blaze powder and Ender Pearl), one Nether Star (yes this means you'll need to kill the Wither), and one [Ender Rod](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#ender-rod-)
 *Place it in the order as the images bellow show, and simple as that.
 
 <table>
    <tr>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/craftstaffo.png" width="100%"></td>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/craftstaffo2.png" width="100%"></td>
+   </tr>
+</table>
+
+***
+
+## Crafting the Ether Lever <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ether_lever.png" width="5%" allign=middle>
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/lever2.png" width="50%">
+
+* The Ether Lever acts like a regular lever, just villually flipped in terms of states (it may create redstone power, I didn't check tbh). The lever needs to ne flipped on and placed on the dirt block which is apart of the first structure (peferrably facing the dragon pedestal). It can not be found as a single item in the world, but can be crafted using natural Minecraft Items.
+
+### How to craft?
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/craftlever.png" width="50%">
+
+* To craft the Ether Lever, you need an Echo Shard (can be found in the Ancient City Chest underground in the Deep Dark), A blaze rod (obtained from killing blazes in the Nether) and a Wither Skull (rare drop from killing Wither Skeletons in the Nether). 
+* Place it in the order as the image bellow shows.
+
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/craftlevero.png" width="50%">
+
+***
+
+## Craft Firefly Orb <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/firefly_orb.png" width="5%" allign=middle>
+
+* The Firefly Orb contains all of the firefly buds and is used for brewing the Elixer of Drake. It gets crushed up in the brewing stand and acts as one of the key ingredients for the Bases.
+
+### How to craft? 
+
+* To craft the firefly orb, you need x6 glass blocks and each of the firefly buds (Ochre, Verdant, and Pearlescent buds) as shown in the image bellow
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/craftfireflyorb.png" width="50%">
+
+***
+
+## Brew The Elixer of Drake
+
+* The Elixer of Drake (Drake is the Swedish word for dragon as Mojang is a Swedish company and for the Ender Dragon) is a custom potion used for the [Chachapoyan Idol](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#chachapoyan-idol-) which gets the Orb of Infinium. It currently just makes the player levitate for 10s if they drink it, but a custom effect may be added for the Elixer of Drake as well as its Bases. The Elixer has 5 Bases and 1 final form that is used for the Idol. The following steps is how you brew The Elixer of Drake:
+
+1. First brew an Awkward Potion (look it up if you need to) and place one in the brewing stand.
+2. Place the [Nether Grass](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#nether-grass-) in the brewing stand. This will make Elixer Base I.
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/grassn.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/base1.png" width="100%"></td>
+   </tr>
+</table>
+3. Leaving each Base int the brewing stand going forward, place the [Mycelium Dust](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#mycelium-dust-) in the brewing stand. This will make Elixer Base II.
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dustn.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/base2.png" width="100%"></td>
+   </tr>
+</table>
+4. Place the [Black Ice](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#black-ice-) in the brewing stand. This will make Elixer Base III.
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/blackicen.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/base3.png" width="100%"></td>
+   </tr>
+</table>
+5. Place the [Red Ice](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#red-ice-) in the brewing stand. This will make Elixer Base IV.
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/redicen.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/base4.png" width="100%"></td>
+   </tr>
+</table>
+6. Place the Firefly Orb in the brewing stand. This will make Elixer Base V.
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/orbn.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/base5.png" width="100%"></td>
    </tr>
 </table>
