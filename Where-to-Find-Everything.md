@@ -2,7 +2,7 @@
 
 Here is a list of all of the items that need to be found in the game and where they can be found:
 
-* Note: All percent chances of finding/dropping are subject to change in future versions for ballancing reasons or issues that may arise, so make sure to check change logs when they arrive. Also I may develop more/better ways of obtaining items in future versions.
+* Note: All percent chances of finding/dropping are subject to change in future versions for ballancing reasons or issues that may arise, so make sure to check change logs when they arrive. Also I may develop more/better ways of obtaining items in future versions. If it does not specify how many of an item can be found per chest, assume 1.
 
 ***
 
@@ -45,4 +45,47 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ***
 
-## Chachapoyan Idol
+## Chachapoyan Idol <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ancientartifactsicon.png" width="5%" align="middle">
+
+<table style="width:100%;table-layout:fixed;">
+  <tr>
+    <td style="width:50%;padding:10px;"><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/idol1.png" alt="idol1"></td>
+    <td style="width:50%;padding:10px;"><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/indianajoneidol.jpg" alt="indianajoneidol"></td>
+  </tr>
+</table>
+
+
+### Where to find?
+
+* The Chachapoyan Idol can be found in both the main and hidden chest in a jungle temple. Its based on the golden idol from the first Indiana Jones movie, modeled after a villager's head. Since jungle temples can be super rare to find in many worlds, especially older seeds, the drop chance is 90%.
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/temple.png" width="50%">
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/templechest.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/templechesti.png" width="100%"></td>
+   </tr>
+</table>
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/templechest2.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/templerchesti2.png" width="100%"></td>
+   </tr>
+</table>
+
+
+***
+
+## Ankh Pendant <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ankh_pendant.png" width="5%" align="middle">
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/egyptian-ankh-pendant.jpg" width="40%">
+
+### Where to find?
+
+* The Ankh Pendant can be found in any of the 4 chests found at the bottom of a desert temple. It has a 50% chance of spawning in any of these 4 chests. The Ankh Pendant is a real Egyptian treasure, sometimes referred to as 'the key to life' and is [representative of eternal life in Ancient Egypt.](https://www.nps.gov/afbg/learn/historyculture/ankh.htm#:~:text=Symbol%20of%20Life-,NPS,eternal%20life%20in%20Ancient%20Egypt.)
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/pyramidchest.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/pyramidchesti.png" width="100%"></td>
+   </tr>
+</table>
+
