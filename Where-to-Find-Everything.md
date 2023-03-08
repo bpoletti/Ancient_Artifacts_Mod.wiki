@@ -206,7 +206,66 @@ Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_M
 
 ***
 
-## **Firefly Buds** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ochre_firefly_bud.png" width="10%" align="middle"> <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/pearlescent_firefly_bud.png" width="10%" align="middle"> <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/verdant_firefly_bud.png" width="10%" align="middle">
+## **Firefly Buds** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ochre_firefly_bud.png" width="10%" align="middle"> <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/verdant_firefly_bud.png" width="10%" align="middle"> <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/pearlescent_firefly_bud.png" width="10%" align="middle">
 
 ### Where to find?
 
+* Wait fireflies are added to Minecraft now?!? No I wish. But by finding all three type of frogs in the wild (orange, white/purple, and green) and feeding magma cubes to them to get the Ochre, Verdant, and Pearlescant Froglights, these Froglights can now be smelted in a furnace and will produce their corresponding firefly bud. These items are apart of a potion Recipe, so make sure to visit the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page.
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/orangelight1.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/greenlight1.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/purplelight1.png" width="100%"></td>
+   </tr>
+</table>
+
+***
+
+## **Elder Guardian Scales** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/elder_guardian_scales.png" width="5%" align="middle">
+
+### Where to find?
+
+* As in the name, the Elder Guardian Scales come from killing the Elder Guardian. It should be pretty much a 100% chance of dropping, but there are typically 3 Elder Guardians per Ocean Monument so you should be fine.
+This item is used on the Idol, so make sure to visit the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page.
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/killguardian.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/scales1.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/scales2.png" width="100%"></td>
+   </tr>
+</table>
+
+***
+
+## **Warden's Heart** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/warden_heart.png" width="5%" align="middle">
+
+### Where to find?
+
+* Legends tell a tale, the tale of the tell tale heart. Sorry, okay, so yes the Warden now will drop his heart when you kill it (scary). Since they are very difficult to kill, it also has a 100% chance of dropping upon beating the Warden.
+This item is used to make the Elixer of Drake, make sure to visit the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page for more info.
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/killwarden.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/heart1.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/heart2.png" width="100%"></td>
+   </tr>
+</table>
+
+***
+
+## **Evoker's Key** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/evoker_key.png" width="5%" align="middle">
+
+### Where to find?
+
+* The Evoker key is one of the items like the Warden's Heart that helps this mod make Elytra and the End late game. It can be found all the way at the Woodland Mansion and has a 60% chance of spawnin in any of the main loot chests. If for some reason the mansion didn't spawn with any keys, I made it where when killing an Evoker, it also will drop the key. This may be changes in later versions to help force players to explore to the mansion vs waiting till they get wings.
+This item is used on the Idol, so make sure to visit the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page.
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/killevoker.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/killevokero.png" width="100%"></td>
+   </tr>
+</table>
