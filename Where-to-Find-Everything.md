@@ -269,3 +269,19 @@ This item is used on the Idol, so make sure to visit the [Recipes and More!](htt
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/killevokero.png" width="100%"></td>
    </tr>
 </table>
+
+***
+
+## **Gilded Plate** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/guilded_plate.png" width="5%" align="middle">
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/plate2.png" width="50%">
+
+### Where to find?
+
+* Completely based of the texure of the Gilded Blackstone block, this a 1 pixle tall plate (not a pressure plate) that can be found in any of the chest of a Piglin Bastion. The plate is used as part of the pedestal structure, so make sure to visit the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page.
+
+| Chest Type           | Chance of Finding Plate |
+|---------------------|-------------------------|
+| Hoglin Stable chest  | 65%                     |
+| Treasure chest       | 85%                     |
+| Other chests         | 50%                     |
+
