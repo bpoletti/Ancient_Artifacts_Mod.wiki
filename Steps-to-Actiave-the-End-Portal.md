@@ -69,7 +69,7 @@ Use the Evoker Key on the Idol. The nose should lift up. If it doesn't you have 
       * <table>
       <tr>
         <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/part7.png" width="100%"></td>
-        <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/step4.jpg" width="100%"></td>
+        <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/step4.png" width="100%"></td>
       </tr>
       </table>
 
