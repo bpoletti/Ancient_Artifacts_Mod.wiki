@@ -207,3 +207,6 @@ Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_M
 ***
 
 ## **Firefly Buds** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ochre_firefly_bud.png" width="10%" align="middle"> <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/pearlescent_firefly_bud.png" width="10%" align="middle"> <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/verdant_firefly_bud.png" width="10%" align="middle">
+
+### Where to find?
+
