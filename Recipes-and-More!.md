@@ -86,7 +86,7 @@ This page will have all of the different crafting and brewing recipes, different
 
 ## Craft Firefly Orb <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/firefly_orb.png" width="5%" allign=middle>
 
-* The Firefly Orb contains all of the firefly buds and is used for brewing the Elixer of Drake. It gets crushed up in the brewing stand and acts as one of the key ingredients for the Bases.
+* The Firefly Orb contains all of the firefly buds and is used for brewing the Elixir of Drake. It gets crushed up in the brewing stand and acts as one of the key ingredients for the Bases.
 
 ### How to craft? 
 
@@ -95,17 +95,17 @@ This page will have all of the different crafting and brewing recipes, different
 
 ***
 
-## Brew The Elixer of Drake
+## Brew The Elixir of Drake
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/brewpotion.png" width="50%">
 
-* The Elixer of Drake (Drake is the Swedish word for dragon as Mojang is a Swedish company and for the Ender Dragon) is a custom potion used for the [Chachapoyan Idol](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#chachapoyan-idol-) which gets the Orb of Infinium. It currently just makes the player levitate for 10s if they drink it, but a custom effect may be added for the Elixer of Drake as well as its Bases. The Elixer has 5 Bases and 1 final form that is used for the Idol. The following steps is how you brew The Elixer of Drake:
+* The Elixir of Drake (Drake is the Swedish word for dragon as Mojang is a Swedish company and for the Ender Dragon) is a custom potion used for the [Chachapoyan Idol](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#chachapoyan-idol-) which gets the Orb of Infinium. It currently just makes the player levitate for 10s if they drink it, but a custom effect may be added for the Elixir of Drake as well as its Bases. The Elixir has 5 Bases and 1 final form that is used for the Idol. The following steps is how you brew The Elixir of Drake:
 
 1. First brew an Awkward Potion (look it up if you need to) and place one in the brewing stand.
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/potionawkward.png" width="50%">
 
 ***
 
-2. Place the Nether Grass in the brewing stand. This will make Elixer Base I.
+2. Place the Nether Grass in the brewing stand. This will make Elixir Base I.
 <table>
    <tr>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/grassn.png" width="100%"></td>
@@ -115,7 +115,7 @@ This page will have all of the different crafting and brewing recipes, different
 
 ***
 
-3. Leaving each Base int the brewing stand going forward, place the Mycelium Dust in the brewing stand. This will make Elixer Base II.
+3. Leaving each Base int the brewing stand going forward, place the Mycelium Dust in the brewing stand. This will make Elixir Base II.
 <table>
    <tr>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dustn.png" width="100%"></td>
@@ -125,7 +125,7 @@ This page will have all of the different crafting and brewing recipes, different
 
 ***
 
-4. Place the Black Ice in the brewing stand. This will make Elixer Base III.
+4. Place the Black Ice in the brewing stand. This will make Elixir Base III.
 <table>
    <tr>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/blackicen.png" width="100%"></td>
@@ -135,7 +135,7 @@ This page will have all of the different crafting and brewing recipes, different
 
 ***
 
-5. Place the Red Ice in the brewing stand. This will make Elixer Base IV.
+5. Place the Red Ice in the brewing stand. This will make Elixir Base IV.
 <table>
    <tr>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/redicen.png" width="100%"></td>
@@ -145,7 +145,7 @@ This page will have all of the different crafting and brewing recipes, different
 
 ***
 
-6. Place the Firefly Orb in the brewing stand. This will make Elixer Base V.
+6. Place the Firefly Orb in the brewing stand. This will make Elixir Base V.
 <table>
    <tr>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/orbn.png" width="100%"></td>
@@ -155,7 +155,7 @@ This page will have all of the different crafting and brewing recipes, different
 
 ***
 
-7. Now place the Warden's Heart in the brewing stand. This will then create the Elixer of Drake, which you can now use for the rest of the steps.
+7. Now place the Warden's Heart in the brewing stand. This will then create the Elixir of Drake, which you can now use for the rest of the steps.
 <table>
    <tr>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/drakepotion.png" width="100%"></td>
