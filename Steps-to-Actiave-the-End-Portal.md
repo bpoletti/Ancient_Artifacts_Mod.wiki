@@ -8,7 +8,7 @@ This is because you can't just yet (ya silly). Just follow these quick steps:
 
 ## Build Base
 
-Right in front of the stair leading up to the portal, place a Nender Brick, then a dirt block on top, then a Nender Brick block on either side of the dirt
+Right in front of the stair leading up to the portal, place a Nender Brick, then a [dirt block](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#dirt-block-very-important-) on top, then a Nender Brick block on either side of the dirt
 
 <table>
   <tr>
