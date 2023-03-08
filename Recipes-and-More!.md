@@ -57,3 +57,11 @@ This page will have all of the different crafting and brewing recipes, different
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/craftstaff.png" width="50%">
 
 *To craft the staff, you will need 1 Eye of Ender (can be crafted with blaze powder and Ender Pearl), one Nether Star (yes this means you'll need to kill the Wither), and one [Ender Rod](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#ender-rod-)
+*Place it in the order as the images bellow show, and simple as that.
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/craftstaffo.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/craftstaffo2.png" width="100%"></td>
+   </tr>
+</table>
