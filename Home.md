@@ -16,8 +16,8 @@ This monument configured using all of the custom items/blocks added to the game,
 ## What it Adds (High Level)
 
 - Several new blocks and items including a magic staff
-- Changes to loottables in the world
-- Disabled End Portal by default
+- Additions of these new items to loottables in the world
+- Disabled End Portal by default, find all items to re-enable it
 
 
 ## Compatibility
