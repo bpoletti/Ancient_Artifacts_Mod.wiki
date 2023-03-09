@@ -1,6 +1,8 @@
 # Ancient Artifacts
 
-This is the Ancient Artifacts Mod Wiki Page. This page will contain info about how the mod works, where to find/craft all of the Blocks/Items in the world, their functionality and purpose, as well as a ton of other useful information and steps.
+This is the Ancient Artifacts Mod Wiki Page. This page will contain info about how the mod works, where to find/craft all of the Blocks/Items in the world, their functionality and purpose, as well as a ton of other useful information and steps. Here are the links to both the Cursedforge and Modrinth sites:
+* [Cursed Forge](https://www.curseforge.com/minecraft/mc-mods/ancient-artifacts-fabric)
+* [Modrinth](https://modrinth.com/mod/ancient_artifacts)
 
 
 ## Description
