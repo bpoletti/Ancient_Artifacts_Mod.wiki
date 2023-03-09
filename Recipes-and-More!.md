@@ -192,4 +192,9 @@ This page will have all of the different crafting and brewing recipes, different
 
 ## The Idol and Dragon Head Forms
 
-The Idol and the Dragon Fossil both have 4 different states. 
+The Idol has 5 different states and the Dragon Fossil has 4 different states. Those states look like the following
+
+***
+
+## Chachapoyan Idol
+
