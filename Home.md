@@ -22,7 +22,7 @@ This monument configured using all of the custom items/blocks added to the game,
 
 ## Compatibility
 
-This mod currenlty only works for Minecraft Fabric 1.19.2, but there are plans to make this mod available for all of 1.19 and prepare it for 1.20 when that releases.
+This mod currenlty only works for Minecraft Fabric 1.19.2 and 1.19.3, but there are plans to make this mod available for all of 1.19 and prepare it for 1.20 when that releases.
 
 ## Support
 
