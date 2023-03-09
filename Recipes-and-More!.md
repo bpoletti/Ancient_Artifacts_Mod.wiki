@@ -1,5 +1,5 @@
 # Crafting Recipes, Structures, blockstates, and other useful information
-This page will have all of the different crafting and brewing recipes, different parts that explain what go into the artifact structure in a litle more detail, and some overall technical changes made with this mod.
+This page will have all of the different crafting and brewing recipes, different parts that explain what go into the artifact structure in a little more detail, and some overall technical changes made with this mod.
 
 ***
 
@@ -7,7 +7,7 @@ This page will have all of the different crafting and brewing recipes, different
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/igloo2.png" width="50%">
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/iglooh.png" width="50%">
 
-* With a Mixin, the igloos now have a 90% pecent chance of generating the underground research basement half of the structure vs the 50% by default. This was because when doing testing, I found that igloos are uncommon structures in general and most of the time when I found one, they never had a basement or the basement was missing when it was supposed to generate. This will allow the [Black Ice](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#black-ice-) to be easier to obtain. Different variables may be changes in future updates to ballence the game and make it more enjoyable
+* With a Mixin, the igloos now have a 90% percent chance of generating the underground research basement half of the structure vs the 50% by default. This was because when doing testing, I found that igloos are uncommon structures in general and most of the time when I found one, they never had a basement, or the basement was missing when it was supposed to generate. This will allow the [Black Ice](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#black-ice-) to be easier to obtain. Different variables may be changes in future updates to balance the game and make it more enjoyable.
 
 ***
 
@@ -15,11 +15,11 @@ This page will have all of the different crafting and brewing recipes, different
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/noeye.png" width="50%">
 
 * With this mod, the game will prevent player from entering the End by default, this is because the Eye of Ender can't be placed in the End portal frame without having a few conditions met. 
-   * An activated [Chachapoyan Idol](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#chachapoyan-idol-) placed on the appropiate blocks
+   * An activated [Chachapoyan Idol](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#chachapoyan-idol-) placed on the appropriate blocks
    * The Ether Lever placed on dirt and switched on
    * The fully built Dragon Pedestal with the End Staff used on it
-* All 3 of these things have to be within ~12 cubic block radius distance from where the player is placing the eye in the frame, otherwise the place can not open the end portal. Origonally I tried to disable the actual portal from working until these conditions were met, but that became too tricky.
-* As following [the steps](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Steps-to-Actiave-the-End-Portal) should allow the Eye of Ender to be placed in the frame and allow the player to enter the End dimention.
+* All 3 of these things have to be within ~12 cubic block radius distance from where the player is placing the eye in the frame, otherwise the place cannot open the end portal. Originally, I tried to disable the actual portal from working until these conditions were met, but that became too tricky.
+* As following [the steps](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Steps-to-Actiave-the-End-Portal) should allow the Eye of Ender to be placed in the frame and allow the player to enter the End dimension.
 
 ***
 
@@ -71,7 +71,7 @@ This page will have all of the different crafting and brewing recipes, different
 ## Crafting the Ether Lever <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ether_lever.png" width="5%" allign=middle>
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/lever2.png" width="50%">
 
-* The Ether Lever acts like a regular lever, just villually flipped in terms of states (it may create redstone power, I didn't check tbh). The lever needs to ne flipped on and placed on the dirt block which is apart of the first structure (peferrably facing the dragon pedestal). It can not be found as a single item in the world, but can be crafted using natural Minecraft Items.
+* The Ether Lever acts like a regular lever, just villually flipped in terms of states (it may create redstone power, I didn't check tbh). The lever needs to ne flipped on and placed on the dirt block which is a part of the first structure (peferrably facing the dragon pedestal). It cannot be found as a single item in the world but can be crafted using natural Minecraft Items.
 
 ### How to craft?
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/craftlever.png" width="50%">
@@ -87,7 +87,7 @@ This page will have all of the different crafting and brewing recipes, different
 ## Obtain Firefly Buds
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/greenlight1.png" width="50%">
 
-* Once obtaining the Froglights from following the [where to find firefly buds page](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#firefly-buds---), you will need to smelt the in the furnace. This is pretty self explanatory, Once smelting thr froglights, you get the fireflies. You need all 3 colors for the Orb however.
+* Once obtaining the Froglights from following the [where to find firefly buds page](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#firefly-buds---), you will need to smelt the in the furnace. This is pretty self-explanatory. Once smelting the froglights, you get the fireflies. You need all 3 colors for the Orb however.
 <table>
    <tr>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/smeltorange.png" width="100%"></td>
@@ -192,9 +192,74 @@ This page will have all of the different crafting and brewing recipes, different
 
 ## The Idol and Dragon Head Forms
 
-The Idol has 5 different states and the Dragon Fossil has 4 different states. Those states look like the following
+The Idol has 5 different states and the Dragon Fossil has 4 different states. Those states look like the following:
 
 ***
 
 ## Chachapoyan Idol
 
+***
+
+### Phase I
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/idolp1.png" width="80%">
+
+* This is the default version
+***
+
+### Phase II
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/idolp2.png" width="80%">
+
+* This version shows after using the Evoker Key
+
+***
+
+### Phase III
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/idolp3.png" width="80%">
+
+* This version shows after using the Ankh Pendant
+
+***
+
+### Phase IV
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/idolp4.png" width="80%">
+
+* This version shows after using the Elder Guardian Scales
+
+***
+
+### Phase V
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/idolp5.png" width="80%">
+
+* This version shows after using the Elixir of Drake
+
+***
+
+## Dragon Fossil
+
+***
+
+### Phase 0
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/fossilp0.png" width="80%">
+
+* This is before placing the dragon fossil
+
+***
+
+### Phase I
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/fossilp1.png" width="80%">
+
+* This is the default version of the dragon pedestal
+
+***
+
+### Phase II
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/fossilp2.png" width="80%">
+
+* This version is after using the Heart of the Sea
+
+***
+
+### Phase III & IV
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/fossilp3.png" width="80%">
+
+* This version is after using the Orb of Infinium. The Staff does not currently change the look of the fossil.
