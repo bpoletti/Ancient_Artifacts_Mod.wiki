@@ -43,8 +43,8 @@ This page will have all of the different crafting and brewing recipes, different
 ***
 
 ## Crafting the End Staff <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/end_staff.png" width="5%" allign=middle>
-<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/end_staff_mdoel1.png" width="15%">
-<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/end_staff_mdoel2.png" width="15%">
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/end_staff_model1.png" width="15%">
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/end_staff_model2.png" width="23%">
 
 * The End Staff is the last piece of the puzzle. Currently does not deal any damage or effects (will update in the future), the Staff make purple particle effects shoot out. It has about a 2-3 second cooldown.
 <table>
