@@ -42,7 +42,7 @@ This page will have all of the different crafting and brewing recipes, different
 
 ***
 
-## Crafting the End Staff <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/end_staff.png" width="5%" allign=middle>
+## Crafting the End Staff <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/end_staff.png" width="10%" allign=middle>
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/end_staff_model1.png" width="15%">
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/end_staff_model2.png" width="23%">
 
@@ -69,7 +69,7 @@ This page will have all of the different crafting and brewing recipes, different
 
 ***
 
-## Crafting the Ether Lever <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ether_lever.png" width="5%" allign=middle>
+## Crafting the Ether Lever <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ether_lever.png" width="10%" allign=middle>
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/lever2.png" width="50%">
 
 * The Ether Lever acts like a regular lever, just villually flipped in terms of states (it may create redstone power, I didn't check tbh). The lever needs to ne flipped on and placed on the dirt block which is a part of the first structure (peferrably facing the dragon pedestal). It cannot be found as a single item in the world but can be crafted using natural Minecraft Items.
@@ -111,7 +111,7 @@ This page will have all of the different crafting and brewing recipes, different
 ***
 
 
-## Craft Firefly Orb <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/firefly_orb.png" width="5%" allign=middle>
+## Craft Firefly Orb <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/firefly_orb.png" width="10%" allign=middle>
 
 * The Firefly Orb contains all of the firefly buds and is used for brewing the Elixir of Drake. It gets crushed up in the brewing stand and acts as one of the key ingredients for the Bases.
 
