@@ -6,7 +6,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ***
 
-## **Totem of Order** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/totem_of_order.png" width="5%" align="middle">
+## **Totem of Order** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/totem_of_order.png" width="10%" align="middle">
 
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/totemorder2.png" width="50%">
 
@@ -19,21 +19,21 @@ Here is a list of all of the items that need to be found in the game and where t
 | Amorer chests        | 30%                     |
 | Mason chests         | 30%                     |
 | Temple chests        | 50%                     |
-| Toolsmith chests     | 25%                     |
-| Weaponsmith chests   | 25%                     |
-| Village House chest  | 40%                     |
+| Toolsmith chests     | 20%                     |
+| Weaponsmith chests   | 20%                     |
+| Village House chest  | 35%                     |
 
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/villagechesti.png" width="50%">
 
 
 ***
 
-## **Totem of Chaos** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/totem_of_chaos.png" width="5%" align="middle">
+## **Totem of Chaos** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/totem_of_chaos.png" width="10%" align="middle">
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/totemchaos2.png" width="50%">
 
 ### Where to find? 
 
-* The totem of chaos can be found in the chest of any pillager outpost. It has an 85% chance of spawning in the chest. Both totems are needed for the final structure. They are each placed on either side of the Chachapoyan Idol on top of Nender Bricks
+* The totem of chaos can be found in the chest of any pillager outpost. It has an 75% chance of spawning in the chest. Both totems are needed for the final structure. They are each placed on either side of the Chachapoyan Idol on top of Nender Bricks
 
 <table>
    <tr>
@@ -45,7 +45,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ***
 
-## **Chachapoyan Idol** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ancientartifactsicon.png" width="5%" align="middle">
+## **Chachapoyan Idol** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ancientartifactsicon.png" width="7%" align="middle">
 
 <table style="width:100%;table-layout:fixed;">
   <tr>
@@ -57,7 +57,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ### Where to find?
 
-* The Chachapoyan Idol can be found in both the main and hidden chest in a jungle temple. Its based on the golden idol from the first Indiana Jones movie, modeled after a villager's head. Since jungle temples can be super rare to find in many worlds, especially older seeds, the drop chance is 90%. To see all forms of the Idol, please refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page. 
+* The Chachapoyan Idol can be found in both the main and hidden chest in a jungle temple. Its based on the golden idol from the first Indiana Jones movie, modeled after a villager's head. Since jungle temples can be super rare to find in many worlds, especially older seeds, the drop chance is 70%. (v1.0.2+) The Idol glows at a light level of 8. When placed, if there are creepers with 1 chunk or <= 16 blocks, all creepers in this radius will ignite and explode, but the Idol will break. To see all forms of the Idol, please refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page. 
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/temple.png" width="50%">
 <table>
    <tr>
@@ -75,12 +75,12 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ***
 
-## **Ankh Pendant** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ankh_pendant.png" width="5%" align="middle">
+## **Ankh Pendant** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ankh_pendant.png" width="10%" align="middle">
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/egyptian-ankh-pendant.jpg" width="50%">
 
 ### Where to find?
 
-* The Ankh Pendant can be found in any of the 4 chests found at the bottom of a desert temple. It has a 50% chance of spawning in any of these 4 chests. The Ankh Pendant is a real Egyptian treasure, sometimes referred to as 'the key to life' and is [representative of eternal life in Ancient Egypt.](https://www.nps.gov/afbg/learn/historyculture/ankh.htm#:~:text=Symbol%20of%20Life-,NPS,eternal%20life%20in%20Ancient%20Egypt.)
+* The Ankh Pendant can be found in any of the 4 chests found at the bottom of a desert temple. It has a 40% chance of spawning in any of these 4 chests. The Ankh Pendant is a real Egyptian treasure, sometimes referred to as 'the key to life' and is [representative of eternal life in Ancient Egypt.](https://www.nps.gov/afbg/learn/historyculture/ankh.htm#:~:text=Symbol%20of%20Life-,NPS,eternal%20life%20in%20Ancient%20Egypt.)
 
 <table>
    <tr>
@@ -91,12 +91,12 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ***
 
-## **Dragon Pedestal** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dragon_pedestal.png" width="5%" align="middle">
+## **Dragon Pedestal** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dragon_pedestal.png" width="10%" align="middle">
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/pedestal2.png" width="50%">
 
 ### Where to find?
 
-* The Dragon Pedestal can found in any dungeon chest. It has a 40% chance of spawning. A placable block, however when placed on top of a a Gilded Plate, will combine with the plate and change the base bottom texture of the block. This is necessary for the steps for activating the End portal. Also refer to the [steps page](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Steps-to-Actiave-the-End-Portal) to know more about what can be placed on the pedestal and in what order.
+* The Dragon Pedestal can found in any dungeon chest. It has a 30% chance of spawning. A placable block, however when placed on top of a a Gilded Plate, will combine with the plate and change the base bottom texture of the block. This is necessary for the steps for activating the End portal. Also refer to the [steps page](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Steps-to-Actiave-the-End-Portal) to know more about what can be placed on the pedestal and in what order.
 
 <table>
    <tr>
@@ -107,11 +107,11 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ***
 
-## **Nether Grass** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/nether_grass.png" width="5%" align="middle">
+## **Nether Grass** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/nether_grass.png" width="10%" align="middle">
 
 ### Where to find?
 
-* Nether Grass can be found in any ruined porta chest. It has a 90% chance of droping and can spawn anywhere from 1-3 in a chest. This item is used to make Elixer Base I. Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page
+* Nether Grass can be found in any ruined porta chest. It has a 55% chance of dropping and can spawn 1 in a chest. This item is used to make Elixer Base I. Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page
 
 <table>
    <tr>
@@ -122,7 +122,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ***
 
-## **Mycelium Dust** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/mycelium_dust.png" width="5%" align="middle">
+## **Mycelium Dust** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/mycelium_dust.png" width="10%" align="middle">
 
 ### Where to find?
 
@@ -136,7 +136,7 @@ The Mycelium Dust is used to make Elixer Base II. Refer to the [Recipes and More
    </tr>
 </table>
 
-## **Black Ice** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/black_ice.png" width="5%" align="middle">
+## **Black Ice** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/black_ice.png" width="10%" align="middle">
 
 ### Where to find?
 
@@ -158,7 +158,7 @@ Black Ice is used to make Elixer Base III. Refer to the [Recipes and More!](http
 
 ***
 
-## **Red Ice** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/red_ice.png" width="5%" align="middle">
+## **Red Ice** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/red_ice.png" width="10%" align="middle">
 
 ### Where to find?
 
@@ -174,12 +174,12 @@ Red Ice is used to make Elixer Base IV. Refer to the [Recipes and More!](https:/
 
 ***
 
-## **Dragon Fossil** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dragon_fossil.png" width="5%" align="middle">
+## **Dragon Fossil** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dragon_fossil.png" width="7%" align="middle">
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/fossil1.png" width="50%">
 
 ### Where to find?
 
-* Modeled after the Ender Dragon head, this item can be found in any chest in an Abandon Mineshaft. It has a 75% chance of dropping in the chest.
+* Modeled after the Ender Dragon head, this item can be found in any chest in an Abandon Mineshaft. It has a 60% chance of dropping in the chest.
 Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page to see all states of the fossil head, where it goes in the structure configuration, and what items are needed.
 
 <table>
@@ -191,11 +191,11 @@ Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_M
 
 ***
 
-## **Ender Rod** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ender_rod.png" width="5%" align="middle">
+## **Ender Rod** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ender_rod.png" width="10%" align="middle">
 
 ### Where to find?
 
-* Modeled after the blaze rod, this mysterious item may have been one used by Endermen to make tools. Wait Endermen and tools? The Ender Rod can be found in the corridor chests in any Stronghold. It has a 95% percent chance of finding so you will easily be able to obtain it once you reach the End Portal. it is used to craft the [Ender Staff](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!#crafting-the-end-staff-) which you can learn more about on the Recipes and more page.
+* Modeled after the blaze rod, this mysterious item may have been one used by Endermen to make tools. Wait Endermen and tools? The Ender Rod can be found in the corridor chests in any Stronghold. It has a 80% percent chance of finding so you will easily be able to obtain it once you reach the End Portal. it is used to craft the [Ender Staff](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!#crafting-the-end-staff-) which you can learn more about on the Recipes and more page.
 
 <table>
    <tr>
@@ -206,7 +206,7 @@ Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_M
 
 ***
 
-## **Firefly Buds** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ochre_firefly_bud.png" width="10%" align="middle"> <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/verdant_firefly_bud.png" width="10%" align="middle"> <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/pearlescent_firefly_bud.png" width="10%" align="middle">
+## **Firefly Buds** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ochre_firefly_bud.png" width="15%" align="middle"> <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/verdant_firefly_bud.png" width="15%" align="middle"> <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/pearlescent_firefly_bud.png" width="15%" align="middle">
 
 ### Where to find?
 
@@ -222,7 +222,7 @@ Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_M
 
 ***
 
-## **Elder Guardian Scales** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/elder_guardian_scales.png" width="5%" align="middle">
+## **Elder Guardian Scales** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/elder_guardian_scales.png" width="10%" align="middle">
 
 ### Where to find?
 
@@ -239,11 +239,11 @@ This item is used on the Idol, so make sure to visit the [Recipes and More!](htt
 
 ***
 
-## **Warden's Heart** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/warden_heart.png" width="5%" align="middle">
+## **Warden's Heart** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/warden_heart.png" width="10%" align="middle">
 
 ### Where to find?
 
-* Legends tell a tale, the tale of the tell tale heart. Sorry, okay, so yes the Warden now will drop his heart when you kill it (scary). Since they are very difficult to kill, it also has a 100% chance of dropping upon beating the Warden.
+* Legends tell a tale, the tale of the tell-tale heart. Sorry, okay, so yes, the Warden now will drop his heart when you kill it (scary). Since they are very difficult to kill, it also has a 100% chance of dropping upon beating the Warden.
 This item is used to make the Elixer of Drake, make sure to visit the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page for more info.
 
 <table>
@@ -256,7 +256,7 @@ This item is used to make the Elixer of Drake, make sure to visit the [Recipes a
 
 ***
 
-## **Evoker's Key** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/evoker_key.png" width="5%" align="middle">
+## **Evoker's Key** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/evoker_key.png" width="10%" align="middle">
 
 ### Where to find?
 
@@ -272,7 +272,7 @@ This item is used on the Idol, so make sure to visit the [Recipes and More!](htt
 
 ***
 
-## **Gilded Plate** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/guilded_plate.png" width="5%" align="middle">
+## **Gilded Plate** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/guilded_plate.png" width="7%" align="middle">
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/plate2.png" width="50%">
 
 ### Where to find?
@@ -281,14 +281,14 @@ This item is used on the Idol, so make sure to visit the [Recipes and More!](htt
 
 | Chest Type           | Chance of Finding Plate |
 |---------------------|-------------------------|
-| Hoglin Stable chest  | 65%                     |
-| Treasure chest       | 85%                     |
+| Hoglin Stable chest  | 60%                     |
+| Treasure chest       | 70%                     |
 | Other chests         | 50%                     |
 
 
 ***
 
-## **Nender Bricks** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/nender_brick.png" width="5%" align="middle">
+## **Nender Bricks** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/nender_brick.png" width="7%" align="middle">
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/nender1.png" width="50%">
 
 ### Where to find?
@@ -305,7 +305,7 @@ The nender bricks are used as part of the pedestal structure, so make sure to vi
 
 ***
 
-## **Dirt Block (Very Important)** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dirt.png" width="5%" align="middle">
+## **Dirt Block (Very Important)** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/dirt.png" width="7%" align="middle">
 
 ### Where to find?
 
