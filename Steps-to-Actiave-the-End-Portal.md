@@ -111,7 +111,7 @@ While looking now at the upper half of the pedestal (at the fossil) place a Hear
 
 ***
 
-## Use Orb of Infinium
+## Use Orb of Infinium   <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/orbinfiniumanimated400.gif" width="7%" align="middle">
 
 While again looking at the fossil, use the Orb of Infinium. The Orb should be removed from your inventory and the eyes should light up pinkish.
 
