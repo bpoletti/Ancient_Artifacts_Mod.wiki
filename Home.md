@@ -26,7 +26,7 @@ This mod currently works for Minecraft Fabric 1.19.2 - 1.20!!!
 
 ## Support
 
-If you have any questions, suggestions, or issues, put them on the issues page or reach out to me through my Discord: Spaghetti Man#8711
+If you have any questions, suggestions, or issues, put them on the issues page or reach out to me through my [Discord Server](https://discord.gg/mDsAbJDHHw).
 Also, here's the [Kofi](https://ko-fi.com/ea6lescoffee) link in case anyone feels generous lol.
 
 ## Credits
