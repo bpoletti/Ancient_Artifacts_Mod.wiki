@@ -312,3 +312,27 @@ The Idol has 5 different states and the Dragon Fossil has 4 different states. Th
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/fossilp3.png" width="80%">
 
 * This version is after using the Orb of Infinium. The Staff does not currently change the look of the fossil.
+
+***
+
+### Advancements
+
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/idolachieve.png" width="50%">
+* In version 1.0.3+ of the mod, Advancements were added for finding rare items or completing certain steps in activating the full artifact structure and unlocking the End Portal
+* Those achievements include:
+     * Not Today Dr. Jones: finding the Chachapoyan Idol
+     * The Key to Everything!: finding the Evoker Key
+     * Ball of Stars: Crafting the Firefly Orb
+     * Taste Like Crap!: Brewing the Elixer of Drake
+     * Wingardium Leviosa: Crafting the End Staff
+     * The Beginning of the End?: All steps have been completed and End gateway can be opened
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/keytoeverything.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/leviosa.png" width="100%"></td>
+   </tr>
+</table>
+
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/thebeginning.png" width="50%">
+
+* Also, in version 1.0.3+, the eyes animate purple/pinkish after placing the Orb of Infinium in the Dragon Fossil, and animate green after using the End Staff at the Dragon Fossil, how cool!
