@@ -55,3 +55,4 @@
     - [The Idol and Dragon Head Forms](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!#the-idol-and-dragon-head-forms)
        - [Chachapoyan Idol States](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!#chachapoyan-idol)
        - [Dragon Fossil States](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!#dragon-fossil)
+    - [Advancements](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!#advancements)
