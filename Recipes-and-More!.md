@@ -318,7 +318,9 @@ The Idol has 5 different states and the Dragon Fossil has 4 different states. Th
 ### Advancements
 
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/idolachieve.png" width="50%">
+
 * In version 1.0.3+ of the mod, Advancements were added for finding rare items or completing certain steps in activating the full artifact structure and unlocking the End Portal
+
 * Those achievements include:
      * Not Today Dr. Jones: finding the Chachapoyan Idol
      * The Key to Everything!: finding the Evoker Key
@@ -326,6 +328,7 @@ The Idol has 5 different states and the Dragon Fossil has 4 different states. Th
      * Taste Like Crap!: Brewing the Elixer of Drake
      * Wingardium Leviosa: Crafting the End Staff
      * The Beginning of the End?: All steps have been completed and End gateway can be opened
+
 <table>
    <tr>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/keytoeverything.png" width="100%"></td>
