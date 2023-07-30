@@ -10,6 +10,7 @@
 ## [Where to Find Everything](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything)
   - [Totem of Order](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#totem-of-order-)
   - [Totem of Chaos](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#totem-of-chaos-)
+  - [Copper Wire](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#copper-wire)
   - [Chachapoyan Idol](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#chachapoyan-idol-)
   - [Ankh Pendant](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#ankh-pendant-)
   - [Dragon Pedestal](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Where-to-Find-Everything#dragon-pedestal-)
