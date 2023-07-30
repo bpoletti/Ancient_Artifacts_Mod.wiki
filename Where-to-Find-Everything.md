@@ -33,7 +33,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ### Where to find? 
 
-* The totem of chaos can be found in the chest of any pillager outpost. It has an 75% chance of spawning in the chest. Both totems are needed for the final structure. They are each placed on either side of the Chachapoyan Idol on top of Nender Bricks
+* The totem of chaos can be found in the chest of any pillager outpost. It has an 65% chance of spawning in the chest. Both totems are needed for the final structure. They are each placed on either side of the Chachapoyan Idol on top of Nender Bricks
 
 <table>
    <tr>
@@ -111,7 +111,7 @@ Here is a list of all of the items that need to be found in the game and where t
 
 ### Where to find?
 
-* Nether Grass can be found in any ruined porta chest. It has a 55% chance of dropping and can spawn 1 in a chest. This item is used to make Elixer Base I. Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page
+* Nether Grass can be found in any ruined porta chest. It has a 40% chance of dropping and can spawn 1 in a chest. This item is used to make Elixer Base I. Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page
 
 <table>
    <tr>
@@ -179,7 +179,7 @@ Red Ice is used to make Elixer Base IV. Refer to the [Recipes and More!](https:/
 
 ### Where to find?
 
-* Modeled after the Ender Dragon head, this item can be found in any chest in an Abandon Mineshaft. It has a 60% chance of dropping in the chest.
+* Modeled after the Ender Dragon head, this item can be found in any chest in an Abandon Mineshaft. It has a 40% chance of dropping in the chest.
 Refer to the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page to see all states of the fossil head, where it goes in the structure configuration, and what items are needed.
 
 <table>
@@ -281,9 +281,9 @@ This item is used on the Idol, so make sure to visit the [Recipes and More!](htt
 
 | Chest Type           | Chance of Finding Plate |
 |---------------------|-------------------------|
-| Hoglin Stable chest  | 60%                     |
+| Hoglin Stable chest  | 40%                     |
 | Treasure chest       | 70%                     |
-| Other chests         | 50%                     |
+| Other chests         | 40%                     |
 
 
 ***
