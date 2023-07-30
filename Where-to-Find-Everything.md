@@ -44,7 +44,15 @@ Here is a list of all of the items that need to be found in the game and where t
 
 
 ***
+## **Copper Wire** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/copper_wire.png" width="2%" align="middle">
 
+### Where to find?
+
+* The Copper Wire is a craftable item which copper from a lightning rod and can power in all directions. 
+* This is **not** a required item for activating the end portal, its simply an added incentive to craft and use the [Ether Lever](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!#crafting-the-ether-lever-)
+* Please view the [Recipes and More!](https://github.com/bpoletti/Ancient_Artifacts_Mod/wiki/Recipes-and-More!) page to find out how to craft and its uses.
+
+***
 ## **Chachapoyan Idol** <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ancientartifactsicon.png" width="7%" align="middle">
 
 <table style="width:100%;table-layout:fixed;">
