@@ -42,6 +42,70 @@ This page will have all of the different crafting and brewing recipes, different
 
 ***
 
+## Crafting and Using Copper Wire <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/copper_wire.png" width="3%" align="middle">
+
+* The Copper Wire can have up to 6 connections (North, South, East, West, Up, Down): 
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/copper_wire_con4ud.png" width="15%" align="middle">
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/rod1.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/rod2.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/rod3.png" width="100%"></td>
+   </tr>
+</table>
+
+* The crafting recipe is 1 iron ingot, top and bottom and one lightning rod in the middle. To craft a lightning rod, you need 3 copper ingots. See images bellow:
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/lightningcraft.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/coppercraft1.png" width="100%"></td>
+   </tr>
+</table>
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/coppercraft2.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/coppercraft3.png" width="100%"></td>
+   </tr>
+</table>
+
+### How to power
+
+* To power the copper wire, you need to craft the Ether Lever, and one Block of Copper (waxed works too, would strongly recommend)
+
+<table>
+   <tr>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/lightoff.png" width="100%"></td>
+     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/lighton.png" width="100%"></td>
+   </tr>
+</table>
+* When powering, lightning sparks will go off, and the texture will turn white, indicating the rod is powered. If the connection is broken, just like Redstone Wire, it will lose power and the non-connected rods will turn back to an off state. 
+
+* It's important to emphasize again that the Ether Lever is the ONLY way to power the Copper Wire rods, and the lever and rod need to be attached to either a normal or waxed normal Copper Block. if either the Ether Lever or Copper Block are broken, the rods will lose power.
+
+* Obviously, the rods can power more than just lights, this is just a demonstration of its uses. Copper Wire was added as a bonus incentive for finding the Wither Skull, Blaze Rod, and Echo Shard to craft the Ether Lever for the Activation Steps. Copper Wire is not a required item, but it may be useful for vertical and horizontal Redstone needs.
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/lightson.gif" width="50%">
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/lighton2.png" width="50%">
+
+***
+
+## Crafting the Ether Lever <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ether_lever.png" width="10%" allign=middle>
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/lever2.png" width="50%">
+
+* The Ether Lever acts like a regular lever, just villually flipped in terms of states (it may create redstone power, I didn't check tbh). The lever needs to ne flipped on and placed on the dirt block which is a part of the first structure (peferrably facing the dragon pedestal). It cannot be found as a single item in the world but can be crafted using natural Minecraft Items.
+
+### How to craft?
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/craftlever.png" width="50%">
+
+* To craft the Ether Lever, you need an Echo Shard (can be found in the Ancient City Chest underground in the Deep Dark), A blaze rod (obtained from killing blazes in the Nether) and a Wither Skull (rare drop from killing Wither Skeletons in the Nether.) 
+
+* Place it in the order as the image bellow shows.
+
+<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/craftlevero.png" width="50%">
+
+***
+
 ## Crafting the End Staff <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/end_staff.png" width="10%" allign=middle>
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/end_staff_model1.png" width="15%">
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/end_staff_model2.png" width="23%">
@@ -66,22 +130,6 @@ This page will have all of the different crafting and brewing recipes, different
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/craftstaffo2.png" width="100%"></td>
    </tr>
 </table>
-
-***
-
-## Crafting the Ether Lever <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/ether_lever.png" width="10%" allign=middle>
-<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/lever2.png" width="50%">
-
-* The Ether Lever acts like a regular lever, just villually flipped in terms of states (it may create redstone power, I didn't check tbh). The lever needs to ne flipped on and placed on the dirt block which is a part of the first structure (peferrably facing the dragon pedestal). It cannot be found as a single item in the world but can be crafted using natural Minecraft Items.
-
-### How to craft?
-<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/craftlever.png" width="50%">
-
-* To craft the Ether Lever, you need an Echo Shard (can be found in the Ancient City Chest underground in the Deep Dark), A blaze rod (obtained from killing blazes in the Nether) and a Wither Skull (rare drop from killing Wither Skeletons in the Nether.) 
-
-* Place it in the order as the image bellow shows.
-
-<img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/craftlevero.png" width="50%">
 
 ***
 
