@@ -160,7 +160,7 @@ This page will have all of the different crafting and brewing recipes, different
 
 ### How to craft? 
 
-* To craft the firefly orb, you need x6 glass blocks and each of the firefly buds (Ochre, Verdant, and Pearlescent buds) as shown in the image bellow
+* To craft the firefly orb, you need x6 glass blocks and each of the firefly buds in any order as of 1.21.1 V1.0.35 as shown in the image bellow
 <img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/craftfireflyorb.png" width="50%">
 
 ***
