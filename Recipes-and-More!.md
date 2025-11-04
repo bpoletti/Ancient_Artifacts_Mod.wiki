@@ -55,20 +55,15 @@ This page will have all of the different crafting and brewing recipes, different
    </tr>
 </table>
 
-* The crafting recipe is 1 iron ingot, top and bottom and one lightning rod in the middle. To craft a lightning rod, you need 3 copper ingots. See images bellow:
+* The crafting recipe is a copper ingot (as of 1.21.1 V1.0.35, iron in older versions) on the top and bottom and one lightning rod in the middle. To craft a lightning rod, you need 3 copper ingots. See images bellow:
 
 <table>
    <tr>
-     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/lightningcraft.png" width="100%"></td>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/coppercraft1.png" width="100%"></td>
-   </tr>
-</table>
-<table>
-   <tr>
      <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/coppercraft2.png" width="100%"></td>
-     <td><img src="https://github.com/bpoletti/Ancient_Artifacts_Mod/blob/master/wiki_images/coppercraft3.png" width="100%"></td>
    </tr>
 </table>
+
 
 ### How to power
 
